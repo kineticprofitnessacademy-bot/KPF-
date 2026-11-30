@@ -2,6 +2,7 @@ import Link from "next/link";
 import { programs } from "@/lib/data";
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import LionelCert from "@/components/LionelCert";
 
 interface Props { params: { slug: string } }
 
@@ -48,6 +49,9 @@ export default function ProgramDetailPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* LIONEL UNIVERSITY · CERT+ (Advanced Personal Training only) */}
+      {program.slug === "advanced-personal-training" && <LionelCert variant="program" />}
 
       {/* WHO IS THIS FOR */}
       <section className="section section-dark">

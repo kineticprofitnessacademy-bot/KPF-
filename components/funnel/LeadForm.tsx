@@ -3,7 +3,7 @@ import { useState } from "react";
 import { trackEvent, trackCustomEvent } from "@/components/MetaPixel";
 import styles from "./LeadForm.module.css";
 
-const WA_NUMBER = "917208299269";
+const WA_NUMBER = "918424009972";
 
 interface LeadFormProps {
   onSuccess?: () => void;

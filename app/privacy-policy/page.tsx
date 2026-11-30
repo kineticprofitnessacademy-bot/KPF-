@@ -59,7 +59,7 @@ export default function PrivacyPolicyPage() {
               },
               {
                 title: "10. Contact Us",
-                body: "For any questions about this Privacy Policy or how we handle your data, please contact the KPF Academy team via WhatsApp at +91 72082 99269 or through the Contact page on this website.",
+                body: "For any questions about this Privacy Policy or how we handle your data, please contact the KPF Academy team via WhatsApp at +91 84240 09972 or through the Contact page on this website.",
               },
             ].map((section) => (
               <div key={section.title}>

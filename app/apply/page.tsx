@@ -35,7 +35,7 @@ export default function ApplyPage() {
     const msg = encodeURIComponent(
       `Hi KPF Academy! I just submitted my application.\n\nName: ${formData.name}\nProgram: ${formData.program}\nCity: ${formData.city}\nFormat: ${formData.format}\n\nPlease guide me on the next steps.`
     );
-    window.open(`https://wa.me/917208299269?text=${msg}`, "_blank");
+    window.open(`https://wa.me/918424009972?text=${msg}`, "_blank");
   };
 
   return (
@@ -76,7 +76,7 @@ export default function ApplyPage() {
                 <p style={{ color: "var(--gray)", fontSize: "0.88rem", lineHeight: 1.7, marginBottom: "1.2rem" }}>
                   Book a free Academic Counselling session. There&apos;s no commitment — just a conversation to help you make the right decision.
                 </p>
-                <a href="https://wa.me/917208299269?text=Hi+KPF!+I'd+like+to+book+a+free+Academic+Counselling+session." target="_blank" rel="noopener noreferrer" className="btn-outline" style={{ fontSize: "0.8rem", padding: "0.65rem 1.4rem", display: "inline-flex" }}>
+                <a href="https://wa.me/918424009972?text=Hi+KPF!+I'd+like+to+book+a+free+Academic+Counselling+session." target="_blank" rel="noopener noreferrer" className="btn-outline" style={{ fontSize: "0.8rem", padding: "0.65rem 1.4rem", display: "inline-flex" }}>
                   Book Academic Counselling →
                 </a>
               </div>
@@ -160,7 +160,7 @@ export default function ApplyPage() {
                     </button>
                     {status === "error" && (
                       <p style={{ color: "#ef4444", fontSize: "0.85rem", textAlign: "center" }}>
-                        Something went wrong. Please <a href="https://wa.me/917208299269" target="_blank" rel="noopener noreferrer" style={{ color: "#25D366" }}>WhatsApp us</a> directly.
+                        Something went wrong. Please <a href="https://wa.me/918424009972" target="_blank" rel="noopener noreferrer" style={{ color: "#25D366" }}>WhatsApp us</a> directly.
                       </p>
                     )}
                     <p style={{ fontSize: "0.78rem", color: "var(--gray2)", textAlign: "center", lineHeight: 1.6 }}>

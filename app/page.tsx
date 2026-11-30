@@ -4,6 +4,7 @@ import TestimonialSlider from "@/components/TestimonialSlider";
 import LeadForm from "@/components/funnel/LeadForm";
 import CtaBgSlider from "@/components/CtaBgSlider";
 import Image from "next/image";
+import LionelCert, { LionelBadge } from "@/components/LionelCert";
 
 
 /* ─── SECTION DIVIDER ────────────────────────────────────────── */
@@ -65,6 +66,10 @@ export default function HomePage() {
                 Book Academic Counselling →
               </a>
             </div>
+
+            <div style={{ marginTop: "1.6rem" }}>
+              <LionelBadge href="/#recognition" />
+            </div>
           </div>
         </div>
 
@@ -83,13 +88,14 @@ export default function HomePage() {
             { icon: "🥗", text: "Sports Nutrition Mastery" },
             { icon: "🎯", text: "Real Coaching Experience" },
             { icon: "🏅", text: "Certification Programs" },
+            { icon: "🎓", text: "Cert+ Recognized by Lionel University" },
             { icon: "🌟", text: "Elite Mentorship" },
             { icon: "📊", text: "Evidence-Based Curriculum" },
             { icon: "🚀", text: "Career Launch Support" },
             { icon: "💪", text: "Practical Application" },
             { icon: "🧠", text: "Science-First Education" },
           ].flatMap((item, i, arr) => [item, ...arr].slice(0, arr.length * 2)).map((item, i) => (
-            <div key={i} className="marqueeItem" aria-hidden={i >= 10}>
+            <div key={i} className="marqueeItem" aria-hidden={i >= 11}>
               <span className="marqueeIcon">{item.icon}</span>
               <span className="marqueeText">{item.text}</span>
               <span className="marqueeDot">✦</span>
@@ -149,6 +155,11 @@ export default function HomePage() {
       </section>
 
       <Divider flip />
+
+      {/* ══ LIONEL UNIVERSITY · CERT+ ═════════════════════════════ */}
+      <LionelCert variant="home" id="recognition" />
+
+      <Divider />
 
       {/* ══ WHY KPF ═══════════════════════════════════════════════ */}
       <section className="section section-dark">

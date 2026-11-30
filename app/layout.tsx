@@ -10,7 +10,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "KPF Academy — Where Fitness Professionals Are Built, Not Just Certified.",
   description:
-    "India's premium academy for personal training, sports nutrition, and fitness business education. Science-based, mentor-led, career-focused.",
+    "India's premium academy for personal training, sports nutrition, and fitness business education. Science-based, mentor-led, career-focused. Cert+ recognized by Lionel University.",
   keywords:
     "KPF, personal training certification, sports nutrition course, fitness education India, fitness trainer course Mumbai, Shraddha Gadit",
   openGraph: {

@@ -63,7 +63,7 @@ export default function TermsPage() {
               },
               {
                 title: "11. Contact",
-                body: "For questions about these Terms and Conditions, contact the KPF Academy team via the Contact page or WhatsApp at +91 72082 99269.",
+                body: "For questions about these Terms and Conditions, contact the KPF Academy team via the Contact page or WhatsApp at +91 84240 09972.",
               },
             ].map((section) => (
               <div key={section.title}>

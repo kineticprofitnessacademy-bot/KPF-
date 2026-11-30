@@ -104,7 +104,7 @@ function doPost(e) {
 
 ## Lead Flow
 
-Every form on the site (Apply page, Contact page, Lead Popup, Homepage form) POSTs to `/api/lead`. The API route writes to Google Sheets (Sheet1). After submission, users are directed to WhatsApp with a pre-filled message to +91 72082 99269.
+Every form on the site (Apply page, Contact page, Lead Popup, Homepage form) POSTs to `/api/lead`. The API route writes to Google Sheets (Sheet1). After submission, users are directed to WhatsApp with a pre-filled message to +91 84240 09972.
 
 ---
 

@@ -45,8 +45,8 @@ export default function ContactPage() {
 
               <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", marginBottom: "3rem" }}>
                 {[
-                  { icon: "📞", label: "Phone", value: "+91 72082 99269", href: "tel:+917208299269" },
-                  { icon: "💬", label: "WhatsApp", value: "Chat on WhatsApp", href: "https://wa.me/917208299269?text=Hi+KPF+Academy!+I+have+a+question+about+your+programs." },
+                  { icon: "📞", label: "Phone", value: "+91 84240 09972", href: "tel:+918424009972" },
+                  { icon: "💬", label: "WhatsApp", value: "Chat on WhatsApp", href: "https://wa.me/918424009972?text=Hi+KPF+Academy!+I+have+a+question+about+your+programs." },
                   { icon: "✉️", label: "Office Hours", value: "Mon–Sat, 10 AM – 7 PM IST", href: null },
                 ].map((c) => (
                   <div key={c.label} style={{ display: "flex", gap: "1.2rem", alignItems: "center" }}>
@@ -68,7 +68,7 @@ export default function ContactPage() {
                 <p style={{ color: "var(--gray)", fontSize: "0.92rem", lineHeight: 1.7, marginBottom: "1.2rem" }}>
                   Book a free Academic Counselling session. In 15 minutes, we&apos;ll help you understand which program fits your goals, your schedule, and your career vision. No pressure. No obligation. Just clarity.
                 </p>
-                <a href="https://wa.me/917208299269?text=Hi+KPF!+I'd+like+to+book+a+free+Academic+Counselling+session." target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ fontSize: "0.8rem", padding: "0.65rem 1.4rem", display: "inline-flex" }}>
+                <a href="https://wa.me/918424009972?text=Hi+KPF!+I'd+like+to+book+a+free+Academic+Counselling+session." target="_blank" rel="noopener noreferrer" className="btn-gold" style={{ fontSize: "0.8rem", padding: "0.65rem 1.4rem", display: "inline-flex" }}>
                   Book on WhatsApp →
                 </a>
               </div>
@@ -102,7 +102,7 @@ export default function ContactPage() {
                   <div style={{ fontSize: "3rem", marginBottom: "1rem" }}>✅</div>
                   <h3 style={{ fontSize: "1.8rem", marginBottom: "0.8rem" }}>Enquiry Received!</h3>
                   <p style={{ color: "var(--gray)", marginBottom: "2rem" }}>Our admissions team will respond within 24–48 hours. For faster response, WhatsApp us directly.</p>
-                  <a href="https://wa.me/917208299269" target="_blank" rel="noopener noreferrer" className="btn-gold">
+                  <a href="https://wa.me/918424009972" target="_blank" rel="noopener noreferrer" className="btn-gold">
                     WhatsApp Us →
                   </a>
                 </div>
@@ -181,7 +181,7 @@ export default function ContactPage() {
           <a href="/brochure.pdf" download className="btn-gold">
   Download Brochure →
 </a>
-          <a href="https://wa.me/917208299269?text=Hi+KPF!+I'd+like+to+book+a+free+Academic+Counselling+session." target="_blank" rel="noopener noreferrer" className="btn-outline">
+          <a href="https://wa.me/918424009972?text=Hi+KPF!+I'd+like+to+book+a+free+Academic+Counselling+session." target="_blank" rel="noopener noreferrer" className="btn-outline">
             Book Academic Counselling
           </a>
         </div>

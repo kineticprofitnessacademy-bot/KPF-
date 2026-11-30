@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import LionelCert from "@/components/LionelCert";
 
 export const metadata = {
   title: "About KPF — Education Beyond Certification",
@@ -39,6 +40,9 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+
+      {/* LIONEL UNIVERSITY · CERT+ */}
+      <LionelCert variant="about" id="recognition" dark={false} />
 
       {/* VISION & MISSION */}
       <section className="section section-dark">

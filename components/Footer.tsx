@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./Footer.module.css";
+import { LionelBadge } from "./LionelCert";
 
 /* ── SOCIAL PLATFORM DATA ─────────────────────────────────────── */
 const SOCIALS = [
@@ -42,7 +43,7 @@ const SOCIALS = [
   },
   {
     label: "WhatsApp",
-    href: "https://wa.me/917208299269",
+    href: "https://wa.me/918424009972",
     color: "#25D366",
     glow: "rgba(37,211,102,0.3)",
     icon: (
@@ -79,6 +80,10 @@ export default function Footer() {
           </p>
 
           <p className={styles.motto}>Education Beyond Certification ✦</p>
+
+          <div style={{ margin: "0 0 1.4rem" }}>
+            <LionelBadge />
+          </div>
 
           {/* PREMIUM SOCIAL ICONS */}
           <div className={styles.socials}>
@@ -121,8 +126,8 @@ export default function Footer() {
 
         <div className={styles.col}>
           <h4 className={styles.colTitle}>Connect</h4>
-          <a href="tel:+917208299269"  className={styles.colLink}>+91 72082 99269</a>
-          <a href="https://wa.me/917208299269" target="_blank" rel="noopener noreferrer" className={styles.colLink}>WhatsApp Us</a>
+          <a href="tel:+918424009972"  className={styles.colLink}>+91 84240 09972</a>
+          <a href="https://wa.me/918424009972" target="_blank" rel="noopener noreferrer" className={styles.colLink}>WhatsApp Us</a>
           <span className={styles.colLink} style={{ color: "var(--gray2)" }}>Mumbai · Surat · Ahmedabad</span>
           <span className={styles.colLink} style={{ color: "var(--gray2)" }}>Mon–Sat, 10 AM – 7 PM IST</span>
           <Link href="/apply" className="btn-gold" style={{ marginTop: "1.5rem", fontSize: "0.72rem", padding: "0.7rem 1.5rem" }}>

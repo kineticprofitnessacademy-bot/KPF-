@@ -1,7 +1,7 @@
 "use client";
 import styles from "./WhatsAppButton.module.css";
 
-const WA_NUMBER = "917208299269";
+const WA_NUMBER = "918424009972";
 const WA_MESSAGE = encodeURIComponent("Hi KPF Academy! I visited your website and would like to learn more about your programs and upcoming batches.");
 const WA_URL = `https://wa.me/${WA_NUMBER}?text=${WA_MESSAGE}`;
 

@@ -529,11 +529,11 @@ export default function FacultyPage() {
               </p>
             </div>
             <div className={cx(styles.contactCards, styles.stagger)}>
-              <a href="tel:+917208299269" className={styles.contactCard}>
+              <a href="tel:+918424009972" className={styles.contactCard}>
                 <span className={styles.contactCardIcon} aria-hidden>📞</span>
                 <div>
                   <span className={styles.contactCardLabel}>Phone</span>
-                  <span className={styles.contactCardVal}>+91 72082 99269</span>
+                  <span className={styles.contactCardVal}>+91 84240 09972</span>
                 </div>
               </a>
               <a href="mailto:shraddhagadit@gmail.com" className={styles.contactCard}>
